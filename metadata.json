@@ -1,0 +1,7 @@
+{
+  "name": "Gestão de Comércios de Bairro",
+  "description": "Uma plataforma empresarial profissional para cadastro e gestão de pequenos comércios locais e seus clientes, facilitando o networking de bairro.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
